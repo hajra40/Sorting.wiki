@@ -7,4 +7,5 @@ It is a simple sorting technique where the elements are swapped if any value (ot
 
 For eg. 
 
-The given array is : 8 1 3 4 0
+The given array is : 8 2 1 3 0
+![Screenshot (41)](https://user-images.githubusercontent.com/68770929/99141090-643de200-266d-11eb-83c7-f36d769749fc.png)
